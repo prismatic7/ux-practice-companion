@@ -70,7 +70,7 @@ jobs:
       # reds the repo.
       - name: Set up Node
         if: hashFiles('package.json') != ''
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v6
         with:
           node-version: "22"
       - name: Node deps
